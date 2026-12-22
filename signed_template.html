@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FuzzPickle: Signed Artifact Audit</title>
+<style>
+body { font-family: system-ui, sans-serif; background: #f6f1e7; color: #1a2233; margin: 0; padding: 20px; }
+h1 { color: #1f3a5f; }
+.card { background: #fffdf8; border: 1px solid #e4dac6; border-radius: 10px; padding: 18px; margin-bottom: 14px; }
+.critical { border-left: 4px solid #a8323e; }
+.info { border-left: 4px solid #2f7d5b; }
+</style>
+</head>
+<body>
+<h1>FuzzPickle V2: Signed Artifact Audit</h1>
+<p><strong>Date:</strong> __DATE__</p>
+<p><strong>Target:</strong> __TARGET__</p>
+<p><strong>Total Findings:</strong> __TOTAL__</p>
+<hr>
+<div id="findings"></div>
+<script>
+const findings = __DATA__;
+const container = document.getElementById('findings');
+if (findings.length === 0) {
+    container.innerHTML = '<div class="card info">✅ No findings detected.</div>';
+} else {
+    findings.forEach(f => {
+        const div = document.createElement('div');
+        div.className = 'card ' + (f.severity === 'CRITICAL' ? 'critical' : 'info');
+        div.innerHTML = `<h3>${f.type}</h3>
+            <p><strong>Severity:</strong> ${f.severity}</p>
+            <p><strong>Detail:</strong> ${f.detail}</p>`;
+        container.appendChild(div);
+    });
+}
+</script>
+</body>
+</html>

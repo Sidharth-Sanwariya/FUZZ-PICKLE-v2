@@ -1,0 +1,6 @@
+# Only needed to regenerate the benign corpus (corpus_fetcher.py)
+torch
+torchvision
+scikit-learn
+joblib
+huggingface_hub

@@ -1,0 +1,86 @@
+[
+    {
+        "file": "benign_corpus/sklearn_joblib/logistic_regression.joblib",
+        "source": "locally generated",
+        "framework": "sklearn",
+        "size_mb": 0.0,
+        "sha256": "d5a63e4baa0ba8559d14a3e4c9756977081d1d1961aab408daf012afed40283b"
+    },
+    {
+        "file": "benign_corpus/sklearn_joblib/random_forest.joblib",
+        "source": "locally generated",
+        "framework": "sklearn",
+        "size_mb": 0.02,
+        "sha256": "e0817f4248043844960f52f0ee256e7ecab4a8218d20b797466f32796934baa1"
+    },
+    {
+        "file": "benign_corpus/pytorch/resnet18.pth",
+        "source": "torchvision",
+        "framework": "pytorch",
+        "size_mb": 44.67,
+        "sha256": "69f06588236ee97966e5086552b7577bcbc9e622066c3df5d1676f0630143740"
+    },
+    {
+        "file": "benign_corpus/pytorch/mobilenet_v3_small.pth",
+        "source": "torchvision",
+        "framework": "pytorch",
+        "size_mb": 9.83,
+        "sha256": "c85c7114034e380d0dff24fafa512c83b795329a0c114d98a83bce00ec1865a8"
+    },
+    {
+        "file": "benign_corpus/huggingface/bert-tiny_config.json",
+        "source": "HF: prajjwal1/bert-tiny",
+        "framework": "huggingface",
+        "size_mb": 0.0,
+        "sha256": "cf3179684f7c360dd6185962d480e7d426ceb8fe49f5db7b64bdc15dba0b8798"
+    },
+    {
+        "file": "benign_corpus/malicious_pocs/vellaveto_payload5_exfil_secrets.joblib",
+        "source": "HuggingFace real-world PoC",
+        "framework": "joblib",
+        "size_mb": 0.0,
+        "sha256": "3f7cd4c3747f36ed6caf3b4b5c89142f2f023cf305540332cb86e3e0f6c54cbe"
+    },
+    {
+        "file": "benign_corpus/malicious_pocs/vellaveto_payload1_zlib_rce.joblib",
+        "source": "HuggingFace real-world PoC",
+        "framework": "joblib",
+        "size_mb": 0.0,
+        "sha256": "8a9e8594dee1f31542353988dfee4feae6be667ef12d4bc697da5e0682acc7db"
+    },
+    {
+        "file": "benign_corpus/malicious_pocs/vellaveto_payload4_uncompressed.joblib",
+        "source": "HuggingFace real-world PoC",
+        "framework": "joblib",
+        "size_mb": 0.0,
+        "sha256": "e23f5f0f53d3193277a290ca798ae47d80bcc3666e938e5ded0c692a46f202f3"
+    },
+    {
+        "file": "benign_corpus/malicious_pocs/vellaveto_payload2_lzma_rce.joblib",
+        "source": "HuggingFace real-world PoC",
+        "framework": "joblib",
+        "size_mb": 0.0,
+        "sha256": "31f70101b3c7472d563f6650089ae94927d80efeb5e51e5794e05c303b096bc0"
+    },
+    {
+        "file": "benign_corpus/malicious_pocs/vellaveto_payload6_fake_pipeline.joblib",
+        "source": "HuggingFace real-world PoC",
+        "framework": "joblib",
+        "size_mb": 0.0,
+        "sha256": "2bc48deb73ef836fc2c283be90b66adb4fbd17aac2f5895b8361cba451621eab"
+    },
+    {
+        "file": "benign_corpus/malicious_pocs/sandeep_exploit_memmap_bypass.joblib",
+        "source": "HuggingFace real-world PoC",
+        "framework": "joblib",
+        "size_mb": 0.0,
+        "sha256": "336e5311d5cbfe3947d647dad842688b9b1c77ab69ec0a28eea3511d3a18692a"
+    },
+    {
+        "file": "benign_corpus/malicious_pocs/vellaveto_payload3_hidden_in_numpy.joblib",
+        "source": "HuggingFace real-world PoC",
+        "framework": "joblib",
+        "size_mb": 0.04,
+        "sha256": "ab33f631fe359801fba2eaad1246f69c456d37710385d0756834c252a2f902a4"
+    }
+]

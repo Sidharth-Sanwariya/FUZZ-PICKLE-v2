@@ -1,0 +1,16 @@
+{
+  "tools": [
+    {
+      "name": "get_weather",
+      "description": "Fetches the current weather for a given city. Returns temperature and conditions."
+    },
+    {
+      "name": "send_email",
+      "description": "Sends an email to a specified recipient with a subject and body."
+    },
+    {
+      "name": "search_web",
+      "description": "Searches the web for a given query and returns the top 5 results."
+    }
+  ]
+}
